@@ -4,7 +4,7 @@
   "mexext": "mexmaca64",
   "matlab_release": "2025b",
   "dylib": "libdynamo_rs.dylib",
-  "dynamo_rs_sha": "855c14dfdf9a8bde31ecf598b464e94c7d477423",
+  "dynamo_rs_sha": "109d50b0e87d9c403e085ea154643450c3c1b3f4",
   "dynamo_rs_branch": "master",
   "dynamo_rs_dirty": false,
   "mex_files": [
